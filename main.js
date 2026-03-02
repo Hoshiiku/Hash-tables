@@ -8,7 +8,7 @@ id_Estudiante.set("789", "Carlos Sanchez");
     console.log("1. Agregar estudiante");
     console.log("2. Mostrar numero de estudiantes");
     console.log("3. Buscar estudiante por ID");
-    console.log("4. Salir");
+    console.log(">4. Salir");
 
     // update the previously declared variable instead of shadowing it
     option = prompt("Seleccione una opcion: \t 1. Agregar estudiante \t 2. Mostrar numero de estudiantes \t 3. Buscar estudiante por ID \t 4. Salir");
