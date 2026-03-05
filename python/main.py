@@ -1,4 +1,4 @@
-Estudiantes = {123 : "Milo", 456 : "Sofia", 789 : "Liam"}
+Estudiantes = {123 : "Milo", 456 : "Sofia", 789 : "Liam", 566 : "Santi"}
 seleccion = 0
 
 
